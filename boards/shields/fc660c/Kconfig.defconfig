@@ -1,0 +1,6 @@
+if SHIELD_FC660C
+
+config ZMK_KEYBOARD_NAME
+    default "FC660C"
+
+endif

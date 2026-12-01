@@ -1,0 +1,2 @@
+config SHIELD_FC660C
+    def_bool $(shields_list_contains,fc660c)

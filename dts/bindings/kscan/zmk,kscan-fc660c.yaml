@@ -1,0 +1,31 @@
+description: FC660C comparator-based capacitive matrix scanner
+
+compatible: "zmk,kscan-fc660c"
+
+include: kscan.yaml
+
+properties:
+  row-select-gpios:
+    type: phandle-array
+    required: true
+    description: Row decoder address bits, least significant bit first.
+  col-select-gpios:
+    type: phandle-array
+    required: true
+    description: Column multiplexer address bits, least significant bit first.
+  col-enable-gpios:
+    type: phandle-array
+    required: true
+    description: Active-low enables for columns 0-7 and 8-15, respectively.
+  strobe-gpios:
+    type: phandle-array
+    required: true
+    description: Active-low sensing and row decoder enable.
+  hysteresis-gpios:
+    type: phandle-array
+    required: true
+    description: Hysteresis control, active high.
+  sense-gpios:
+    type: phandle-array
+    required: true
+    description: Comparator output, active low.

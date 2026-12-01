@@ -1,0 +1,2 @@
+zephyr_library()
+zephyr_library_sources_ifdef(CONFIG_FC660C_KSCAN drivers/kscan_fc660c.c)

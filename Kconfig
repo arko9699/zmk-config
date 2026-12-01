@@ -1,0 +1,5 @@
+config FC660C_KSCAN
+    bool
+    default y if SHIELD_FC660C
+    select GPIO
+    depends on KSCAN
