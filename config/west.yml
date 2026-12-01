@@ -10,5 +10,9 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    - name: analog-matrix-module
+      url: https://github.com/petejohanson/analog-matrix-module
+      revision: main
+      path: modules/analog-matrix-module
   self:
     path: config
